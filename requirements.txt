@@ -1,0 +1,6 @@
+praw
+sqlalchemy
+python-dotenv
+psycopg2-binary
+pandas
+textblob
